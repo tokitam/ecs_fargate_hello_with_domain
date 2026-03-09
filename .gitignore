@@ -1,0 +1,17 @@
+# CDK
+cdk/node_modules/
+cdk/dist/
+cdk/cdk.out/
+cdk/.cdk.staging/
+
+# TypeScript
+*.js
+*.d.ts
+*.js.map
+
+# CDK asset staging
+*.asset.json
+
+# OS
+.DS_Store
+Thumbs.db
